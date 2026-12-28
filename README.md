@@ -2,4 +2,4 @@
 <a 
    <p align="center">
 <a 
-   src="https://files.catbox.moe/8q5kyv.png">
+   <img src="https://files.catbox.moe/8q5kyv.png">
